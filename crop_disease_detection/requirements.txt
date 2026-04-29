@@ -1,0 +1,35 @@
+# =====================================================
+# Crop Disease Detection — Python Requirements
+# =====================================================
+
+# Core ML / DL
+tensorflow>=2.12.0
+keras>=2.12.0
+
+# Data handling
+numpy>=1.23.0
+pandas>=1.5.0
+
+# Image processing
+Pillow>=9.4.0
+opencv-python>=4.7.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ML utilities
+scikit-learn>=1.2.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Notebook support
+jupyter>=1.0.0
+ipykernel>=6.22.0
+
+# Optional UI
+streamlit>=1.22.0
+
+# Config
+pyyaml>=6.0
